@@ -1,0 +1,27 @@
+Layer,Resource,Billing unit,Rate USD,Normal quantity,Peak quantity,Normal monthly USD,Peak monthly USD
+Compute,EC2 m7i.large,instance-hours,0.12075,1460,2180,176.295,263.235
+Compute,EBS gp3,GB-month,0.0952,60,89.589041,5.712,8.528877
+Database,RDS Multi-AZ db.m6i.large,hours,0.424,730,730,309.52,309.52
+Database,RDS gp3 Multi-AZ,GB-month,0.274,100,100,27.4,27.4
+Network,ALB,hours,0.027,730,730,19.71,19.71
+Network,ALB LCU,LCU-hours,0.008,730,2190,5.84,17.52
+Network,NAT gateways,gateway-hours,0.052,1460,1460,75.92,75.92
+Network,NAT data,GB,0.052,50,150,2.6,7.8
+Network,Public IPv4,IP-hours,0.005,2920,2920,14.6,14.6
+Network,Cross AZ billable data,GB,0.01,100,300,1.0,3.0
+Edge/security,CloudFront viewer billable transfer,GB,0.11,0,1024,0.0,112.64
+Edge/security,CloudFront HTTPS billable requests,10k requests,0.012,0,500,0.0,6.0
+Edge/security,CloudFront data to origin,GB,0.06,5,20,0.3,1.2
+Edge/security,WAF Web ACL,ACL-month,5,1,1,5,5
+Edge/security,WAF rules,rule-month,1,6,6,6,6
+Edge/security,WAF requests,million,0.6,5,15,3.0,9.0
+Edge/security,Route 53 zone,zone-month,0.5,1,1,0.5,0.5
+Edge/security,KMS keys,key-month,1,3,3,3,3
+Edge/security,Secrets Manager,secret-month,0.4,2,2,0.8,0.8
+Monitoring,CloudWatch dashboard,dashboard-month,3,1,1,3,3
+Monitoring,CloudWatch alarm metric allowance,metric-month,0.1,24,24,2.4,2.4
+Monitoring,CloudWatch detailed/custom metrics,metric-month,0.3,21,30,6.3,9.0
+Monitoring,CloudWatch standard logs ingestion,GB,0.63,20,60,12.6,37.8
+Monitoring,CloudWatch retention/queries allowance,USD allowance,1,1,3,1,3
+Monitoring,S3/SNS/snapshot/API allowance,USD allowance,1,5,12,5,12
+TOTAL,,,,,,687.5,958.57
