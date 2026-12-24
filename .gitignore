@@ -1,0 +1,21 @@
+# Environment variables and credentials
+.env
+.env.*
+.aws/
+credentials
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+
+# Infrastructure state
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Python cache
+__pycache__/
+
+# Operating system files
+.DS_Store
