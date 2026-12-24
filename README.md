@@ -33,7 +33,7 @@ Planning assumptions: 100,000 registered users, 10,000 daily active users, up to
 
 ![Government E-Services Portal — AWS Solution Architecture](assets/solution-architecture.png)
 
-The image is the exported, editable Lucidchart design from the architecture phase. Question marks in the original snapshot denote provisional assumptions; this README and the detailed design files record the subsequent proposed configuration and validation requirements. The ALB is shown at the VPC level for readability; it actually spans both public subnets. The diagram is a logical design, not evidence of deployment.
+The diagram is an updated export of the editable Lucidchart solution architecture. It reflects the selected network topology, security controls, scaling policies, and Multi-AZ database design. The ALB spans both public subnets. Availability and capacity targets require validation. This diagram represents the proposed architecture, not a deployed environment.
 
 ## 4. Request and data flow
 
